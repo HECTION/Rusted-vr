@@ -1,0 +1,9 @@
+{
+  "name": "vr-lobby",
+  "version": "1.0.0",
+  "description": "VR lobby game server: serves the game page and relays up to 10 players in one shared lobby",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0" },
+  "engines": { "node": ">=18" }
+}
